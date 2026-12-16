@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=E3B8FF&height=160&section=header&text=ir3n311&fontSize=48&fontColor=0d1117&fontAlignY=42&desc=backend%20engineer&descAlignY=62&descSize=16&descColor=0d1117&animation=fadeIn" width="100%"/>
+<img src="./assets/header.svg" width="100%" alt="ir3n311, backend engineer"/>
 
 <br/>
 
@@ -14,6 +14,18 @@
 ![](https://img.shields.io/badge/InfluxDB-E3B8FF?style=flat-square&logo=influxdb&logoColor=1a1a2e)
 ![](https://img.shields.io/badge/Grafana-E3B8FF?style=flat-square&logo=grafana&logoColor=1a1a2e)
 ![](https://img.shields.io/badge/k6-E3B8FF?style=flat-square&logo=k6&logoColor=1a1a2e)
+
+</div>
+
+<br/>
+
+---
+
+<br/>
+
+<div align="center">
+
+<img src="./assets/terminal.svg" width="96%" alt="terminal: irene, backend engineer"/>
 
 </div>
 
@@ -77,6 +89,30 @@ Load testing suites, latency profiling under high concurrency, automated thresho
 
 <div align="center">
 
+<img src="./assets/pipeline.svg" width="96%" alt="from sensors to Grafana dashboards"/>
+
+</div>
+
+<br/>
+
+---
+
+<br/>
+
+<div align="center">
+
+<img src="./assets/loadtest.svg" width="96%" alt="animated load test"/>
+
+</div>
+
+<br/>
+
+---
+
+<br/>
+
+<div align="center">
+
 ### tech stack
 
 <br/>
@@ -112,38 +148,6 @@ Load testing suites, latency profiling under high concurrency, automated thresho
 
 <div align="center">
 
-### trophies
-
-<br/>
-
-[![trophies](https://github-profile-trophy.vercel.app/?username=ir3n311&theme=tokyonight&no-frame=true&margin-w=8&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
-<br/>
-
----
-
-<br/>
-
-<div align="center">
-
-### activity
-
-<br/>
-
-[![activity graph](https://github-readme-activity-graph.vercel.app/graph?username=ir3n311&theme=tokyo-night&hide_border=true&color=E3B8FF&line=E3B8FF&point=ffffff&area=true&bg_color=0d1117)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
-<br/>
-
----
-
-<br/>
-
-<div align="center">
-
 ### contribution snake
 
 <br/>
@@ -154,7 +158,17 @@ Load testing suites, latency profiling under high concurrency, automated thresho
   <img alt="contribution snake" src="https://raw.githubusercontent.com/ir3n311/ir3n311/output/github-contribution-grid-snake.svg"/>
 </picture>
 
-<sub>to activate: add <a href="https://github.com/Platane/snk">.github/workflows/snake.yml</a> to this repo — runs automatically every day.</sub>
+</div>
+
+<br/>
+
+---
+
+<br/>
+
+<div align="center">
+
+<img src="./assets/cat.svg" width="96%" alt="pixel cat coding"/>
 
 </div>
 
